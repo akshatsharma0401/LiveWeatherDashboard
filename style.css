@@ -1,0 +1,635 @@
+
+/* =================================
+   1. GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+button, input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+.navbar {
+    background: #142d50;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #facc15;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #facc15;
+}
+
+.location-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 17px;
+    transition: 0.3s;
+}
+
+.location-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   3. MAIN CONTAINER
+================================= */
+
+.container {
+    width: 86%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    margin: 5px 0;
+    color: #142d50;
+}
+
+.subtitle {
+    color: #64748b;
+}
+
+.date-box {
+    background: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+
+/* =================================
+   4. SEARCH SECTION
+================================= */
+
+.search-section {
+    margin-bottom: 25px;
+}
+
+#searchForm {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 9px;
+    border-radius: 12px;
+    border: 1px solid #dbe4f0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.search-icon {
+    padding: 0 12px;
+}
+
+#cityInput {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 15px;
+    background: transparent;
+}
+
+#searchBtn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#searchBtn:hover {
+    background: #1d4ed8;
+}
+
+#searchBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #dc2626;
+    margin-top: 10px;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+
+/* =================================
+   5. GENERAL CARDS
+================================= */
+
+.card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+
+/* =================================
+   6. CURRENT WEATHER
+================================= */
+
+.current-weather {
+    background: linear-gradient(120deg, #173b6c, #2563eb);
+    color: white;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.17);
+}
+
+.section-label {
+    color: #bfdbfe;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.weather-left h2 {
+    font-size: 29px;
+    margin-top: 10px;
+}
+
+.country {
+    color: #dbeafe;
+}
+
+.temperature-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0 10px;
+}
+
+.main-icon {
+    font-size: 75px;
+}
+
+.temperature-row h1 {
+    font-size: 65px;
+    line-height: 1.2;
+}
+
+#weatherDescription {
+    color: #dbeafe;
+    font-size: 17px;
+}
+
+.feels-like {
+    color: #dbeafe;
+}
+
+.weather-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    min-width: 200px;
+}
+
+.weather-highlight {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.weather-highlight > span {
+    font-size: 26px;
+}
+
+.weather-highlight small {
+    color: #bfdbfe;
+}
+
+.weather-highlight h3 {
+    font-size: 16px;
+}
+
+.favorite-btn {
+    background: rgba(255,255,255,0.16);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 11px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+
+/* =================================
+   7. SECTION HEADINGS
+================================= */
+
+.details-section,
+.forecast-section,
+.saved-section {
+    margin-top: 40px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    color: #142d50;
+    font-size: 22px;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =================================
+   8. WEATHER DETAILS GRID
+================================= */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.detail-card {
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(37,99,235,0.1);
+}
+
+.detail-card span {
+    font-size: 27px;
+}
+
+.detail-card p {
+    color: #64748b;
+    margin: 8px 0 3px;
+    font-size: 14px;
+}
+
+.detail-card h3 {
+    font-size: 23px;
+    color: #142d50;
+}
+
+
+/* =================================
+   9. HOURLY FORECAST
+================================= */
+
+.hourly-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 13px;
+}
+
+.hour-card {
+    background: white;
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.hour-card:hover {
+    transform: translateY(-5px);
+    background: #eaf2ff;
+}
+
+.hour-card p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.hour-card span {
+    display: block;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.hour-card h3 {
+    color: #142d50;
+}
+
+
+/* =================================
+   10. WEEKLY FORECAST
+================================= */
+
+.weekly-card {
+    padding: 10px 25px;
+}
+
+.day-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items: center;
+    text-align: center;
+    padding: 17px 5px;
+    border-bottom: 1px solid #e5eaf2;
+}
+
+.day-row:last-child {
+    border-bottom: none;
+}
+
+.day-name {
+    text-align: left;
+    font-weight: 600;
+}
+
+.day-icon {
+    font-size: 25px;
+}
+
+.day-temp {
+    font-weight: bold;
+    color: #142d50;
+}
+
+.day-rain {
+    font-size: 13px;
+    color: #2563eb;
+}
+
+
+/* =================================
+   11. SAVED CITIES
+================================= */
+
+.saved-cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.city-chip {
+    background: white;
+    border: 1px solid #dbe4f0;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.city-chip:hover {
+    background: #eaf2ff;
+    border-color: #2563eb;
+}
+
+.city-chip button {
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    font-size: 17px;
+}
+
+
+/* =================================
+   12. LOADING ANIMATION
+================================= */
+
+.loading {
+    text-align: center;
+    padding: 35px;
+    color: #2563eb;
+}
+
+.spinner {
+    width: 35px;
+    height: 35px;
+    border: 4px solid #dbeafe;
+    border-top: 4px solid #2563eb;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: auto auto 12px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =================================
+   13. FOOTER
+================================= */
+
+footer {
+    background: #142d50;
+    color: #dbeafe;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 60px;
+}
+
+footer h3 {
+    color: white;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+
+/* =================================
+   14. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hourly-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .location-btn {
+        font-size: 12px;
+        padding: 9px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .current-weather {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .temperature-row h1 {
+        font-size: 50px;
+    }
+
+    .main-icon {
+        font-size: 55px;
+    }
+
+    .details-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .detail-card {
+        padding: 15px;
+    }
+
+    .detail-card h3 {
+        font-size: 18px;
+    }
+
+    .hourly-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .day-row {
+        grid-template-columns: 1fr 0.7fr 1fr;
+        gap: 5px;
+    }
+
+    .day-rain {
+        display: none;
+    }
+
+    #searchForm {
+        padding: 5px;
+    }
+
+    #searchBtn {
+        padding: 10px 14px;
+    }
+
+    #cityInput {
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+
+}
